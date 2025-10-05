@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SoftPalTool", "SoftPalTool\SoftPalTool.csproj", "{AE61C8DB-3EB9-442E-A16F-FD6CF6FF2A86}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AE61C8DB-3EB9-442E-A16F-FD6CF6FF2A86}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE61C8DB-3EB9-442E-A16F-FD6CF6FF2A86}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE61C8DB-3EB9-442E-A16F-FD6CF6FF2A86}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE61C8DB-3EB9-442E-A16F-FD6CF6FF2A86}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2CBF73C9-74EF-4F6A-A332-457FC74F8674}
+	EndGlobalSection
+EndGlobal
